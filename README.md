@@ -1,76 +1,66 @@
-<div align="center">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#14123a"/>
+      <stop offset="100%" stop-color="#05050f"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00f7ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#00f7ff" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=220&section=header&text=LAZYONE-CAT&fontSize=60&fontColor=00f7ff&animation=fadeIn&fontAlignY=38&desc=//%20initializing%20neural%20interface...&descAlignY=58&descSize=18" width="100%"/>
+  <rect width="900" height="280" fill="url(#bg)"/>
+  <rect width="900" height="280" fill="url(#grid)"/>
 
-<a href="https://github.com/lazyone-cAT">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=%3E+Booting+system...;%3E+Hello%2C+human.+I+am+LazyOne.;%3E+Building+the+future%2C+one+commit+at+a+time.;%3E+Status%3A+ONLINE+%F0%9F%9F%A2" alt="Typing SVG" />
-</a>
+  <!-- stars -->
+  <g fill="#fff">
+    <circle cx="60" cy="40" r="1.4"><animate attributeName="opacity" values="1;0.1;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="220" r="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="60" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="30" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="230" r="1.1"><animate attributeName="opacity" values="1;0.1;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="80" r="1.3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="480" cy="250" r="1"><animate attributeName="opacity" values="1;0.2;1" dur="3.7s" repeatCount="indefinite"/></circle>
+  </g>
 
-![Profile Views](https://komarev.com/ghpvc/?username=lazyone-cAT&color=00f7ff&style=for-the-badge&label=SCANS+DETECTED)
+  <!-- rotating HUD rings -->
+  <g transform="translate(450 140)" fill="none" stroke="#00f7ff">
+    <circle r="125" stroke-opacity="0.25" stroke-dasharray="4 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="105" stroke-opacity="0.5" stroke-dasharray="60 20 10 20">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="85" stroke="#ff2bd6" stroke-opacity="0.45" stroke-dasharray="2 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
-</div>
+  <!-- scanning beam -->
+  <rect x="0" y="-60" width="900" height="60" fill="url(#beam)">
+    <animate attributeName="y" from="-60" to="280" dur="4s" repeatCount="indefinite"/>
+  </rect>
 
----
+  <!-- corner brackets -->
+  <g stroke="#00f7ff" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M15 45V15H45"/><path d="M855 15H885V45"/>
+    <path d="M15 235V265H45"/><path d="M885 235V265H855"/>
+  </g>
 
-## `> whoami`
-
-```yaml
-codename:   LazyOne-CAT
-role:       Developer / Creator / Digital Explorer
-base:       Earth, Sector: Bhubaneswar
-mission:    Build smart things with minimum effort, maximum impact
-motto:      "Work smarter, not harder."
-status:     ⚡ ONLINE
-```
-
-## `> loading skills.exe`
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=00f7ff)
-![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=00f7ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=00f7ff)
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=00f7ff)
-![Git](https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=00f7ff)
-
-</div>
-
-> ✏️ Edit this list to match your real stack.
-
-## `> active_projects`
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| 🛰️ **Project Alpha** | Short description here | `IN PROGRESS` |
-| 🧬 **Project Beta** | Short description here | `PLANNING` |
-| 🌌 **Project Gamma** | Short description here | `ONLINE` |
-
-## `> system_stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lazyone-cAT&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7ff&icon_color=00f7ff&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazyone-cAT&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7ff&text_color=c9d1d9" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lazyone-cAT&theme=tokyonight&hide_border=true&background=0d1117&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff" />
-
-</div>
-
-## `> open_comms_channel`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-lazyone--cAT-0a0a0a?style=for-the-badge&logo=github&logoColor=00f7ff)](https://github.com/lazyone-cAT)
-[![Email](https://img.shields.io/badge/Email-Transmit-0a0a0a?style=for-the-badge&logo=gmail&logoColor=00f7ff)](mailto:your@email.com)
-
-</div>
-
-<div align="center">
-
-```
-[ END OF TRANSMISSION ]
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-</div>
+  <!-- text -->
+  <text x="450" y="148" text-anchor="middle" font-family="Courier New, monospace" font-size="58" font-weight="bold" fill="#00f7ff" filter="url(#glow)" letter-spacing="8">LAZYONE-CAT
+    <animate attributeName="opacity" values="1;1;0.85;1;1;0.9;1" dur="5s" repeatCount="indefinite"/>
+  </text>
+  <text x="450" y="182" text-anchor="middle" font-family="Courier New, monospace" font-size="15" fill="#ff2bd6" letter-spacing="6">[ NEURAL INTERFACE ONLINE ]</text>
+  <text x="30" y="30" font-family="Courier New, monospace" font-size="11" fill="#00f7ff" opacity="0.7">SYS.ID // LZ-CAT-01</text>
+  <text x="870" y="262" text-anchor="end" font-family="Courier New, monospace" font-size="11" fill="#00f7ff" opacity="0.7">SECTOR: BHUBANESWAR // STATUS: ACTIVE</text>
+</svg>
